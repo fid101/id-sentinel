@@ -1,0 +1,8 @@
+opencv-python-headless>=4.8,<5
+numpy>=1.24
+Pillow>=10.0
+streamlit>=1.30
+qrcode>=7.4
+scikit-image>=0.21      # only used by tools/make_samples.py (public-domain demo portrait)
+pytesseract>=0.3.10     # optional: needs the Tesseract binary for OCR cross-check
+pytest>=7.0
