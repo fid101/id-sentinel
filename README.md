@@ -37,7 +37,7 @@ flowchart LR
 ## 🚀 Quick start (2 minutes)
 
 ```bash
-git clone https://github.com/<your-username>/id-sentinel.git
+git clone https://github.com/fid101/id-sentinel.git
 cd id-sentinel
 pip install -r requirements.txt
 streamlit run app.py
